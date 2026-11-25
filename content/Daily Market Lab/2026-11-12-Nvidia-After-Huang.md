@@ -18,15 +18,15 @@ Nvidia's board announced that Jensen Huang resigned as President, CEO, and board
 
 ## 🧠 My Analysis (Before Checking)
 
-| Lens | My initial view |
-| :--- | :--- |
-| ⚖️ Policy | The U.S. government will probably tighten chip exports to China because of this scandal. Keeping more chips inside the U.S. might lower prices for U.S. tech companies. |
-| 🌍 Geopolitics | Washington will get even stricter on China and may use this case to push new rules. |
-| 💧 Liquidity | Not sure. |
-| 🌡️ Macro | Not sure. |
-| 🎯 Momentum | Nvidia's rivals might pick up momentum while Nvidia deals with the mess. |
-| 📑 Institutional reports | Not covered yet. |
-| 📈 Chart | Not covered yet. |
+| Lens                     | My initial view                                                                                                                                                         |
+| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ⚖️ Policy                | The U.S. government will probably tighten chip exports to China because of this scandal. Keeping more chips inside the U.S. might lower prices for U.S. tech companies. |
+| 🌍 Geopolitics           | Washington will get even stricter on China and may use this case to push new rules.                                                                                     |
+| 💧 Liquidity             | Not sure.                                                                                                                                                               |
+| 🌡️ Macro                | Not sure.                                                                                                                                                               |
+| 🎯 Momentum              | Nvidia's rivals might pick up momentum while Nvidia deals with the mess.                                                                                                |
+| 📑 Institutional reports | Not covered yet.                                                                                                                                                        |
+| 📈 Chart                 | Not covered yet.                                                                                                                                                        |
 
 Writing "Not sure" in half the table feels a little uncomfortable, though it does its job. It points straight at the gaps I still need to work on.
 
