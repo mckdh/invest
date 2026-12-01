@@ -1,4 +1,6 @@
-# Long-Term Investing vs. Day Trading vs. Swing Trading: What I've Learned So Far
+---
+title: "Long-Term Investing vs. Day Trading vs. Swing Trading: What I've Learned So Far"
+---
 
 When I first got into investing, I was only interested in long-term investing. Many investing YouTubers say it's the way to grow your wealth significantly, and I believed them. But as I learned more methods, I became curious about day trading and swing trading too. Here is how I see the three styles today.
 

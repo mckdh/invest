@@ -2,8 +2,6 @@
 title: "Ryan's Investment & Trading Notes"
 ---
 
-# Welcome to Ryan's Investment Notes 📈
-
 This is a personal blog where I log what I learn from trading Micro E-mini Nasdaq futures (MNQ), index ETFs, and stocks.
 
 ### 📌 What I Focus On

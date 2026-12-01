@@ -3,8 +3,6 @@ title: "Nvidia After Huang: 7-Lens Read (Nov 12, 2026)"
 date: 2026-11-12
 ---
 
-# Nvidia After Huang: 7-Lens Read (Nov 12, 2026) 📉
-
 Jensen Huang resigned as Nvidia's CEO on Thursday, and I used the news as a practice round for my seven-lens market routine. First, I forced myself to write down my own gut read before looking up the data. Then I checked what the market actually did and graded where I got it wrong. I am keeping this as a personal study log to sharpen my thinking over time.
 
 ## 📰 The News

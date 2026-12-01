@@ -3,8 +3,6 @@ title: "A Week After the Nvidia Shock: 7-Lens Market Log (Nov 12 to 20, 2026)"
 date: 2026-11-20
 ---
 
-# A Week After the Nvidia Shock: 7-Lens Market Log (Nov 12 to 20, 2026) 📉
-
 This week I tried a simple habit: write down my own read across seven lenses first, then check it against the actual numbers. Jensen Huang stepping down as Nvidia's CEO kicked things off, though the week quickly became about a lot more than one headline. I am keeping this as a personal study log to sharpen my thinking over time.
 
 ## 📰 The Trigger

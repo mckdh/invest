@@ -3,8 +3,6 @@ title: "Nvidia's +30% Flip and the Defensive Shift: 7-Lens Log (Nov 26 to Dec 1,
 date: 2026-12-01
 ---
 
-# Nvidia's +30% Flip and the Defensive Shift: 7-Lens Log (Nov 26 to Dec 1, 2026) 🔄
-
 This is round two of my seven-lens habit. First, I write down my own market read before looking up any numbers. Then I check the real data and grade where I missed. Round one started when Jensen Huang stepped down at Nvidia. Twelve days later, the story flipped completely and he is back as CEO. I still jump to quick guesses without checking numbers, so I keep this study log to catch my own blind spots.
 
 ## ⚖️ Lens 1: Policy
